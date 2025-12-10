@@ -1,0 +1,58 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --app-bg: #f8fafc;
+  --panel-bg: rgba(255, 255, 255, 0.92);
+  --panel-solid-bg: #ffffff;
+  --panel-alt-bg: #f1f5f9;
+  --sidebar-bg: #eef2ff;
+  --canvas-bg: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --grid-color: rgba(15, 23, 42, 0.08);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --app-bg: #0f172a;
+  --panel-bg: rgba(15, 23, 42, 0.92);
+  --panel-solid-bg: #111827;
+  --panel-alt-bg: #1f2937;
+  --sidebar-bg: #1f2937;
+  --canvas-bg: #0f172a;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #cbd5f5;
+  --grid-color: rgba(148, 163, 184, 0.12);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--app-bg);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.bg-base-200 {
+  background-color: var(--sidebar-bg);
+}
+
+.bg-base-50 {
+  background-color: var(--panel-solid-bg);
+}
+
+
